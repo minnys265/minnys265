@@ -1,127 +1,86 @@
 <h1 align="center">Hi 👋, I'm Martin Stamenkovski</h1>
-<h3 align="center">Full Stack Developer · Freelancer</h3>
 
 <p align="center">
-  <a href="https://minnys265.netlify.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-minnys265.netlify.app-854CE6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+  <a href="https://minnys265.netlify.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=FF3D7F&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;.NET+%C2%B7+React+%C2%B7+React+Native;Freelancer+building+web+%26+mobile+apps;AI-assisted+builder" alt="Typing intro" />
   </a>
-  <a href="https://minnys265.netlify.app/cv/" target="_blank">
-    <img src="https://img.shields.io/badge/CV-View-22C55E?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV" />
-  </a>
-  <a href="https://www.linkedin.com/in/martin-stamenkovski-7923a1259/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:martin-stamenkovski@hotmail.com">
-    <img src="https://img.shields.io/badge/Email-martin--stamenkovski%40hotmail.com-0078D4?style=for-the-badge" alt="Email" />
-  </a>
+</p>
+
+<p align="center">
+  <a href="https://minnys265.netlify.app"><img src="https://img.shields.io/badge/Portfolio-minnys265.netlify.app-FF3D7F?style=for-the-badge&logo=netlify&logoColor=white&labelColor=0F2A2E" alt="Portfolio" /></a>
+  <a href="https://minnys265.netlify.app/cv/"><img src="https://img.shields.io/badge/CV-View-FF3D7F?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=0F2A2E" alt="CV" /></a>
+  <a href="https://www.linkedin.com/in/martin-stamenkovski-7923a1259/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F2A2E" alt="LinkedIn" /></a>
+  <a href="mailto:martin-stamenkovski@hotmail.com"><img src="https://img.shields.io/badge/Email-martin--stamenkovski%40hotmail.com-0078D4?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=0F2A2E" alt="Email" /></a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **Full Stack Developer** from **Macedonia**, focused on **.NET**, **React**, **Web APIs**, and **MVC**.
+I'm a **Full Stack Developer** from **Macedonia**, working across **.NET**, **React** and **React Native**.
+In my free time I **freelance**, building web and mobile apps for customers. I also have hands-on experience in production, logistics and machine maintenance, and I like turning real-world problems into clean, practical software.
 
-In my free time I work as a **freelancer**, building web and app projects for customers. I also have hands-on experience in production, logistics, and machine maintenance — I like turning real-world problems into clean software solutions.
-
-- 🔭 Portfolio: [minnys265.netlify.app](https://minnys265.netlify.app)
-- 📄 CV: [minnys265.netlify.app/cv](https://minnys265.netlify.app/cv/)
-- 🌱 Always learning and shipping side projects
-- 💼 Open to freelance & developer opportunities
-- 📫 **martin-stamenkovski@hotmail.com**
+- 🚀 **Currently building:** Cleaning Calendar (Moja Chistka), a cross-platform app for a cleaning business (Expo, React Native, TypeScript, Firebase)
+- 🌱 **Always:** learning and shipping side projects
+- 💼 **Open to** freelance work and developer roles. [Get in touch](mailto:martin-stamenkovski@hotmail.com)
 
 ---
 
 ## 🛠️ Tech Stack
 
-<h3 align="left">Frontend</h3>
-<p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="42" height="42" alt="HTML5" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="42" height="42" alt="CSS3" /></a>
-  <a href="https://www.javascript.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" /></a>
-  <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="42" height="42" alt="TypeScript" /></a>
-  <a href="https://react.dev/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="42" height="42" alt="React" /></a>
-  <a href="https://reactnative.dev/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="42" height="42" alt="React Native" /></a>
-  <a href="https://nextjs.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="42" height="42" alt="Next.js" /></a>
-  <a href="https://angular.io/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" width="42" height="42" alt="Angular" /></a>
-  <a href="https://getbootstrap.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="42" height="42" alt="Bootstrap" /></a>
-  <a href="https://tailwindcss.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="42" height="42" alt="Tailwind CSS" /></a>
-  <a href="https://sass-lang.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" width="42" height="42" alt="Sass" /></a>
-  <a href="https://jquery.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" width="42" height="42" alt="jQuery" /></a>
-</p>
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=cs,ts,js,python,cpp,html,css&theme=dark" alt="Languages" />
 
-<h3 align="left">Backend & Databases</h3>
-<p align="left">
-  <a href="https://learn.microsoft.com/dotnet/csharp/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="42" height="42" alt="C#" /></a>
-  <a href="https://dotnet.microsoft.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" width="42" height="42" alt=".NET" /></a>
-  <a href="https://www.python.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" height="42" alt="Python" /></a>
-  <a href="https://isocpp.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="42" height="42" alt="C++" /></a>
-  <a href="https://nodejs.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="42" height="42" alt="Node.js" /></a>
-  <a href="https://www.microsoft.com/sql-server" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="42" height="42" alt="MS SQL" /></a>
-  <a href="https://www.postgresql.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL" /></a>
-</p>
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,tailwind,sass,bootstrap,jquery&theme=dark" alt="Frontend" />
 
-<h3 align="left">Tools & AI</h3>
-<p align="left">
-  <a href="https://git-scm.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" height="42" alt="Git" /></a>
-  <a href="https://github.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="42" height="42" alt="GitHub" /></a>
-  <a href="https://www.postman.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="42" height="42" alt="Postman" /></a>
-  <a href="https://swagger.io/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" width="42" height="42" alt="Swagger" /></a>
-  <a href="https://code.visualstudio.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="42" height="42" alt="VS Code" /></a>
-  <a href="https://visualstudio.microsoft.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" width="42" height="42" alt="Visual Studio" /></a>
-  <a href="https://cursor.com/" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/cursor.svg" width="42" height="42" alt="Cursor" /></a>
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/claude.svg" width="42" height="42" alt="Claude" />
-  <a href="https://chatgpt.com/" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/openai.svg" width="42" height="42" alt="ChatGPT" /></a>
-  <a href="https://gemini.google.com/" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/googlegemini.svg" width="42" height="42" alt="Gemini" /></a>
-  <a href="https://www.deepseek.com/" target="_blank"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/deepseek.svg" width="42" height="42" alt="DeepSeek" /></a>
-  <a href="https://higgsfield.ai/" target="_blank"><img src="https://img.shields.io/badge/Higgsfield-111111?style=flat" height="42" alt="Higgsfield" /></a>
-</p>
+**Backend & Databases**<br/>
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,postgres,firebase&theme=dark" alt="Backend" />
+<img src="https://img.shields.io/badge/MS%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" height="48" alt="MS SQL Server" />
+
+**Mobile**<br/>
+<img src="https://skillicons.dev/icons?i=react&theme=dark" alt="React Native" />
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" height="48" alt="Expo" />
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman,netlify&theme=dark" alt="Tools" />
+
+**AI Tools**<br/>
+<img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+<img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+<img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek" />
+<img src="https://img.shields.io/badge/Higgsfield-111111?style=for-the-badge" alt="Higgsfield" />
 
 ---
 
-## 💻 Software
+## 🚀 Featured Projects
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows11/windows11-original.svg" width="42" height="42" alt="Windows 11" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="42" height="42" alt="VS Code" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" width="42" height="42" alt="Visual Studio" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="42" height="42" alt="SQL Server" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL" />
-</p>
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **[Cleaning Calendar (Moja Chistka)](https://minnys265.netlify.app/#projects)** | Cleaning business app for admins and workers: calendar jobs, customer locations, map pins, payments and auth | Expo · React Native · TypeScript · Firebase |
+| **[PizzaApp (Angular + .NET)](https://github.com/minnys265/Anuglar_NET_Project)** | Full-stack pizza ordering app with auth and order customization | Angular · .NET Core · PostgreSQL |
+| **[MoviesApp](https://github.com/minnys265/Web_API_Projects/tree/main/MoviesApp)** | .NET Web API to manage favorite movie genres and a personal movie list | .NET Web API |
+| **[NotesApp](https://github.com/minnys265/Web_API_Projects/tree/main/NotesApp)** | Note-taking app with register, login and note management | ASP.NET Web API |
+| **[BurgerApp](https://github.com/minnys265/MVC_Projects/tree/main/BurgerApp/SEDC.BurgerApp.DataAccess)** | Web app for ordering burgers from different locations | ASP.NET MVC |
+| **[Small Projects](https://github.com/minnys265/Small-Projects)** | Calculator, WeatherApp, Tic Tac Toe, My Food and more | HTML · CSS · JavaScript |
 
----
-
-## 🤝 Connect
-
-<p align="center">
-  <a href="https://github.com/MinnyS420" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/martin-stamenkovski-7923a1259/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/m.stamenkovski.7/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:martin-stamenkovski@hotmail.com">
-    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge" alt="Email" />
-  </a>
-</p>
+👉 See everything on my **[portfolio](https://minnys265.netlify.app)**.
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MinnyS420&theme=tokyonight" height="165" alt="GitHub profile details" />
-  <img src="https://streak-stats.demolab.com/?user=MinnyS420&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=minnys265&show_icons=true&hide_border=true&bg_color=081A1D&title_color=FF3D7F&icon_color=FF3D7F&text_color=C9D6D8&count_private=true" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=minnys265&layout=compact&hide_border=true&bg_color=081A1D&title_color=FF3D7F&text_color=C9D6D8" height="165" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MinnyS420&theme=tokyonight" height="165" alt="Top languages by repo" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MinnyS420&theme=tokyonight" height="165" alt="Top languages by commits" />
+  <img src="https://streak-stats.demolab.com/?user=minnys265&hide_border=true&background=081A1D&ring=FF3D7F&fire=FF3D7F&currStreakLabel=FF3D7F&sideLabels=C9D6D8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8AA3A6&stroke=0F2A2E" height="165" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MinnyS420&color=854CE6&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=minnys265&color=FF3D7F&style=for-the-badge" alt="Profile views" />
 </p>
