@@ -73,8 +73,8 @@ In my free time I **freelance**, building web and mobile apps for customers. I a
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=minnys265&show_icons=true&hide_border=true&bg_color=081A1D&title_color=FF3D7F&icon_color=FF3D7F&text_color=C9D6D8&count_private=true" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=minnys265&layout=compact&hide_border=true&bg_color=081A1D&title_color=FF3D7F&text_color=C9D6D8" height="165" alt="Top languages" />
+  <img src="./assets/stats.svg" height="165" alt="GitHub stats" />
+  <img src="./assets/top-langs.svg" height="165" alt="Top languages" />
 </p>
 
 <p align="center">
